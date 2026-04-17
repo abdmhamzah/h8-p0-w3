@@ -1,0 +1,27 @@
+{
+  "name": "h8-p0-w3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "ex10-perkalianUnik.js",
+  "scripts": {
+    "test": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abdmhamzah/h8-p0-w3.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/abdmhamzah/h8-p0-w3/issues"
+  },
+  "homepage": "https://github.com/abdmhamzah/h8-p0-w3#readme",
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.4"
+  }
+}
